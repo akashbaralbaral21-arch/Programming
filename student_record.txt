@@ -1,0 +1,5 @@
+ram,12
+sita,23
+hira,14
+gita,34
+gita,24
